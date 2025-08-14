@@ -1,72 +1,15 @@
+import HeroSection from "./HeroSection";
 import Navbar from "./Navbar";
+import ProductPage from "./ProductPage";
+import Footer from "./Footer";
+import EndOfThePage from "./EndOfThePage";
 // import './app.css'
 function HomePage() {
   return (
     <>
-      <div className="bg-gray-100  ">
-        <Navbar />
-        {/* content + img */}
-        <div className="grid grid-cols-2">
-          {/* content  */}
-          <div className="flex flex-col  ml-[55px] justify-center  ">
-            <h1 className="text-black font-extrabold ">
-              FIND CLOTHES <br /> THAT MATCHES <br /> YOUR STYLE
-            </h1>
-            <p className="text-sm text-black/60 mt-5">
-              Browse through our diverse range of meticulously crafted garments,
-              designed <br />
-              to bring out your individuality and cater to your sense of style.
-            </p>
-            <div>
-              <button className="bg-black text-white w-[210px] h-[52px] py-4 put mt-5">
-                Shop Now
-              </button>
-            </div>
-            {/* cards */}
-            <div className="flex items-center">
-              <div className="px-5 flex flex-col items-center">
-                <h3 className="text-black font-bold text-[40px]">200+</h3>
-                <p>International Brand</p>
-              </div>
-
-              <hr className="w-px h-16 bg-gray-300 mx-2 border-0" />
-
-              <div className="px-5 flex flex-col items-center">
-                <h3 className="text-black font-bold text-[40px]">2,000+</h3>
-                <p>High-Quality Products</p>
-              </div>
-
-              <hr className="w-px h-16 bg-gray-300 mx-2 border-0" />
-
-              <div className="px-5 flex flex-col items-center mb-6">
-                <h3 className="text-black font-bold text-[40px] ">30,000+</h3>
-                <p>Happy Customers</p>
-              </div>
-            </div>
-
-            {/* ====cards */}
-          </div>
-          {/*=== content */}
-          {/* img */}
-
-          <div className="relative h-[663px] overflow-hidden ">
-            <img src="/assets/fashions.jpg" alt="Fashion" className="absolute top-[134px]  h-[663px] object-fill bg-white w-[1440px]" />
-            <img
-              src="/assets/star.png"
-              alt="Star"
-              className="absolute top-[45%] left-14 z-50 w-[56px] h-[56px]"
-            />
-            <img
-            src="/assets/star.png"
-            alt="Star Right"
-            className="absolute top-[20%] z-50 right-[10%] w-[104px] h-[104px]"
-          />
-          </div>
-          {/* =====img */}
-        </div>
-        {/* ======content+img */}
-      </div>
-      <div className="bg-black grid grid-cols-5 px-8 py-4  ">
+    <Navbar/>
+     <HeroSection/> 
+       <div className="bg-black grid grid-cols-5 px-8 py-4  ">
         <div className="w-[166px] h-[33px]">
           <img alt="ver" src="../public/assets/versaceNew.png" />
         </div>
@@ -82,7 +25,10 @@ function HomePage() {
         <div>
           <img src="../public/assets/calvin.png" />
         </div>
-      </div>
+      </div> 
+      <ProductPage/>
+      <Footer/>
+      <EndOfThePage/>
     </>
   );
 }
